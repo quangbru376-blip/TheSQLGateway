@@ -22,9 +22,9 @@ public class SqlGatewayServlet extends HttpServlet {
         try {
             Class.forName("org.postgresql.Driver");
 
-            String dbUrl = "jdbc:postgresql://localhost:5432/murach";
-            String user = "postgres";
-            String password = "1234";
+            String dbUrl = "jdbc:postgresql://ep-nameless-sound-bim6n2g3-pooler.c-5.ap-southeast-1.aws.neon.tech/neondb?user=neondb_owner&password=npg_8bMRahIY7vmr&sslmode=require&channelBinding=require";
+            String user = "neondb_owner";
+            String password = "npg_8bMRahIY7vmr";
 
             Connection connection = DriverManager.getConnection(dbUrl, user, password);
             Statement statement = connection.createStatement();
